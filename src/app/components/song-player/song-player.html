@@ -1,0 +1,31 @@
+<footer class="player-bar">
+  <div class="current-track">
+    @if (musicService.currentTrack()) {
+      <img [src]="musicService.currentTrack()?.coverUrl" class="player-art">
+      <div class="track-text">
+        <div class="song-title">{{ musicService.currentTrack()?.title }}</div>
+        <div class="artist-name">{{ musicService.currentTrack()?.artist }}</div>
+      </div>
+    } @else {
+      <div class="song-title">Select a song to play</div>
+    }
+  </div>
+
+  <div class="player-controls">
+    <div class="control-buttons">
+      <button class="icon-btn">⏮</button>
+      <button class="play-btn">▶</button>
+      <button class="icon-btn">⏭</button>
+    </div>
+    <div class="progress-container">
+      <span class="time">0:00</span>
+      <input type="range" class="progress-bar">
+      <span class="time">4:00</span>
+    </div>
+  </div>
+
+  <div class="volume-box">
+    <span>🔊</span>
+    <input type="range" class="volume-slider">
+  </div>
+</footer>

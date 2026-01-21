@@ -1,0 +1,66 @@
+.player-bar {
+  position: fixed;
+  bottom: 0; /* Fixes the bar to the bottom of the screen */
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background-color: #000000;
+  border-top: 1px solid #282828;
+  display: flex; /* Creates the three-column Spotify layout */
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  z-index: 9999;
+}
+
+/* Left Column: Song Info */
+.current-track {
+  width: 30%;
+  display: flex;
+  align-items: center;
+}
+
+.current-track img {
+  width: 56px;
+  height: 56px;
+  border-radius: 4px;
+  margin-right: 12px;
+}
+
+/* Middle Column: The Spotify Button Layout */
+.player-controls {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers play buttons horizontally */
+  gap: 8px;
+}
+
+.control-buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* Space between buttons */
+}
+
+.play-btn {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Right Column: Volume */
+.volume-box {
+  width: 30%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+}

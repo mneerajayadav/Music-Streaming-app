@@ -1,0 +1,20 @@
+<div class="main-content">
+  <h1 class="page-title">Browse Songs</h1>
+  
+  <div class="song-grid">
+    @for (song of songs; track song.id) {
+      <div class="song-card">
+        <div class="card-image-wrapper">
+          <img [src]="song.coverUrl" [alt]="song.title" class="card-img">
+          <!-- <button class="hover-play-icon" (click)="playSong(song)">▶</button> -->
+        </div>
+        
+        <div class="card-details">
+          <h3>{{ song.title }}</h3>
+          <p>{{ song.artist }} • {{ song.genre }}</p>
+          <button class="play-track-btn" (click)="playSong(song)">Play Track</button>
+        </div>
+      </div>
+    }
+  </div>
+</div>

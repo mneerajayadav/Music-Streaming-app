@@ -1,0 +1,40 @@
+.navbar {
+  display: flex;
+  justify-content: center; /* Centers the Home, Artists, Playlists links */
+  align-items: center;
+  padding: 0 40px;
+  background-color: #070707;
+  height: 64px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border: none;
+}
+
+.logo {
+  position: absolute;
+  left: 40px;
+  color: #E91E63;
+  font-weight: bold;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #E91E63; 
+  text-shadow: 0 0 10px rgba(29, 185, 84, 0.5);
+} 
